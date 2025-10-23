@@ -1,0 +1,1 @@
+# bsqcgambling-docs
